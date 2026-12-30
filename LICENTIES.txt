@@ -1,0 +1,118 @@
+GOFAST: No Way Back
+Verhaal, personages, muziek en animebeelden: GoFast (Ilias Bouassida).
+
+Gebruikte onderdelen van anderen:
+
+1. Microsoft Rocketbox avatar library (lichamen en basisbewegingen, aangepast en opnieuw gekleurd,
+   ook de toeristen, de dansen en de ganzen en eenden op De Wallen)
+   MIT License. Copyright (c) Microsoft Corporation.
+
+2. three.js (3D-engine)
+   MIT License. Copyright (c) 2010-2026 three.js authors.
+
+3. CMU Graphics Lab Motion Capture Database (vechtbewegingen, omgezet)
+   "The data used in this project was obtained from mocap.cs.cmu.edu.
+   The database was created with funding from NSF EIA-0196217."
+
+4. Alle interieurs (achter de ramen en waar je zelf naar binnen loopt), drankautomaten, borden en posters
+   Zelf gemaakt voor deze game (met Blender), met stills uit de anime van GoFast
+   en figuren uit de Rocketbox-bibliotheek (zie 1).
+   De straten van Akihabara, de Oudezijds Voorburgwal, De Wallen en de Spuistraat zijn met de hand nagebouwd.
+   Alle winkelnamen en logo's zijn verzonnen, ook De Stekker, De Familie, De Uppercut en Club REGEN.
+   Ze horen niet bij een bestaande coffeeshop of club. Kopen in die zaken gaat alleen met speelgeld.
+   Het haar, het gezicht, de kleding en de zonnebril van GoFast zijn eigen werk.
+
+5. Lettertypes Anton, Saira Condensed, Archivo (kantoor Web4Work), Caveat (op het whiteboard) en Noto Serif CJK JP (galerie in Tokio)
+   SIL Open Font License 1.1.
+
+6. Kantoor van Web4Work
+   Eigen bedrijf van GoFast. De schermen laten zijn eigen site en zijn eigen werk zien (web4work.nl).
+   Prijzen en teksten komen van web4work.nl, gezien op 23 december 2026.
+
+MIT License
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+WINKELS (map w/)
+Shirts, patches, telefoonhoesje, albumhoes, reisposters en omslagen van de reisgidsen: eigen ontwerpen voor GOFAST, zelf getekend.
+Letters in de ontwerpen: Anton, Archivo Black en Saira (SIL Open Font License), Noto Sans CJK (SIL Open Font License).
+Vluchtprijzen in w/winkel.json: gezien op Google Vluchten op 23 december 2026, per vlucht nagekeken. Prijzen veranderen elke dag.
+Reisgidsen: producten van pdfmarkt.nl.
+
+BOMEN EN PLANTEN (map t/: blad, bast)
+Bladeren van de bomen: bewerkt uit EZ Tree, Copyright (c) 2024 Daniel Greenheck, MIT-licentie (zelfde tekst als hierboven).
+Schors van de bomen: bark_brown_02 en bark_willow_02 van Poly Haven, CC0 (publiek domein).
+Hortensia's, klimplanten, boomrooster, klinkers, bakstenen en hardsteen: zelf gemaakt voor GOFAST.
+
+MEDELLIN (24 december 2026)
+Muurschilderingen (t/mur): uit de eigen referentiebeelden van GoFast. Bladeren en bloemen (t/bloei, t/trop) en alle tegels, bakstenen en verf: zelf gemaakt in Blender en Python.
+Letters: Jost, Bangers, Titan One, Sedgwick Ave Display, Rubik Spray Paint (SIL Open Font License 1.1), Permanent Marker (Apache License 2.0).
+Namen van stations zijn plaatsnamen. Het vervoersbedrijf "Metro Valle" en alle winkelnamen zijn verzonnen.
+
+PHUKET: AO LOM, DIEREN EN VERKEER (25 december 2026)
+Zand, golfplaat, dakpannen, planken, graniet, palmen, bos, bladeren, dieren, helmen, hesjes, tuktuk en scooters: zelf gemaakt voor GOFAST in Blender en Python.
+"Fasto Go" en "GoFast Tuk Tuk" zijn eigen, verzonnen namen.
+
+SCHERP VERGROTEN VAN HET BEELD
+Bewerkt uit AMD FidelityFX Super Resolution 1.0, Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved. MIT-licentie (zelfde tekst als hierboven).
+
+VERSIE 29 (december 2026)
+Zalen, meubels, woonboot, havenkantine, kraan, flats, containers en andere losse modellen: uit de eigen bouwpakketten 1 tot en met 4 van GoFast.
+Materialen van de zalen (w/kamertex): zelf gemaakt voor GOFAST. Letters op borden: Anton en Saira (SIL Open Font License), Noto Sans CJK en Noto Serif CJK (SIL Open Font License), DejaVu Sans (vrije licentie van Bitstream Vera).
+Bioscoop: de film is de eigen anime van GoFast. Reclame in de zaal: eigen werk.
+King of Fades en Amsterdam Bandenservice: naam en logo met toestemming van de eigenaren. De gezichten van de mensen die er werken zijn verzonnen.
+Eten en drinken (w/lekker.webp): zelf gemaakte beelden, gemaakt met open modellen op onze eigen kaart (Z-Image-Turbo en Depth-Anything-V2-Small, beide Apache 2.0). Geen foto's, merken of logo's van anderen.
+Casino, juwelier, luxe spullen en winkels te huur: alles gaat met speelgeld.
+Alle andere namen van winkels, kranten, clubs, busmaatschappijen en personen zijn verzonnen. Lijkt er iemand op, dan is dat toeval.
+
+KAART VAN SWIFTERBANT, DE A6 EN DE KETELBRUG (s/swift.krt, js/swift*.js)
+Gebouwen, bouwjaren en adressen: Basisregistratie Adressen en Gebouwen (BAG), Kadaster, via PDOK. Public Domain Mark 1.0.
+Wegen, stoepen, water, bomen, lantaarns, bruggen en straatnamen: Basisregistratie Grootschalige Topografie (BGT), via PDOK. CC0 1.0.
+Weglijnen en rijrichtingen: Nationaal Wegenbestand (NWB), Rijkswaterstaat, via PDOK. Public Domain Mark 1.0.
+Opgehaald op 25 en 26 december 2026. Bewerkt: vormen vereenvoudigd. Gevels, daken, hoogtes, winkelnamen en mensen zijn zelf bedacht.
+Ibiza en Gran Canaria: eigen ontwerp van GOFAST, vrij nagemaakt en veel kleiner dan in het echt. Vorm, wegen en gebouwen zelf getekend; er zijn geen kaartdata, kaartbeelden of foto's van anderen gebruikt. Modellen: eigen werk en de eigen bouwpakketten van GOFAST. Namen van clubs, bars, winkels, boten en personen op de eilanden zijn verzonnen; ONTEMBAAR is van GOFAST. Muziek: eigen nummers van GoFast.
+Agadir en Amsterdam Luxury: naam en letters van het restaurant met toestemming van de eigenaar, geregeld door GOFAST. Straat, restaurant en plaatjes zelf nagebouwd en zelf getekend, geen foto's of kaartdata van anderen. Het hotel, alle buren, personen, auto's en kentekens zijn verzonnen. Muziek: eigen nummers van GoFast.
+
+KAARTDATA EN ONDERDELEN VAN AMSTERDAM 1 OP 1, CENTRAAL STATION EN DE FLATS IN MEDELLIN
+
+1. OpenStreetMap: straten, rijrichtingen, voetpaden, water, winkelplekken, bomen, perrons en sporen
+   © OpenStreetMap contributors. Beschikbaar onder de Open Database License (ODbL) 1.0.
+   https://www.openstreetmap.org/copyright
+   Shibuya, Dotonbori en Gion (js/deel_tok.wasm): huizen, hoogtes, straten, paden en sporen uit OpenStreetMap, 30 december 2026, zelfde licentie.
+   De delen van t/a1_stad.wasm en t/a1_cs.wasm die uit OpenStreetMap komen vallen onder dezelfde licentie.
+
+2. 3DBAG: plek, hoogte en dakvorm van de gebouwen
+   © 3DBAG door 3D geoinformation research group (TU Delft) en 3DGI. Licentie CC BY 4.0. https://3dbag.nl
+   Aangepast: vereenvoudigd en opnieuw ingekleurd, met zelf bedachte gevels.
+
+3. Basisregistratie Grootschalige Topografie (BGT): bestrating, stoepen, kades en straatmeubilair
+   Bron: Kadaster, via PDOK. Naamsvermelding: BGT, Kadaster. https://www.pdok.nl
+   Aangepast: vereenvoudigd en opnieuw ingekleurd.
+
+4. Foto's achter de winkelruiten, gevels, graffiti, eten, tv-beelden, uitzichten en posters
+   Gemaakt met Z-Image-Turbo van Tongyi-MAI (model onder Apache License 2.0), daarna nagekeken en bijgesneden.
+   Er staan geen bestaande merken en geen bestaande mensen op.
+
+5. Letters op de winkelborden, straatnaamborden en stationsborden
+   Abril Fatface, Alfa Slab One, Anton, Barlow, Bungee, Limelight, Oleo Script, Pacifico, Passion One, Righteous, Rye,
+   Saira Condensed en Yeseva One. SIL Open Font License 1.1.
+
+6. Gevels, station, treinen, kamers en code: zelf gemaakt voor deze game (met Blender en eigen code).
+   Alle winkelnamen en de naam van de spoorwegmaatschappij zijn verzonnen.
+   Centraal Station is nagebouwd naar de echte vorm, zonder logo's van bestaande bedrijven.
+
+Player figure (a/gofast.json, m/a_gofast.json): made after the owner's own drawing; working pictures made from that drawing with open models on our own card (Apache 2.0). Bones and base shape: Microsoft Rocketbox (MIT).
+GoFast Mansion: eigen ontwerp van GOFAST (eiland, huis, tuin, jungle, gebedshuis, vliegtuig en racebaan), alle modellen zelf gemaakt.
