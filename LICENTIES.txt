@@ -116,3 +116,4 @@ KAARTDATA EN ONDERDELEN VAN AMSTERDAM 1 OP 1, CENTRAAL STATION EN DE FLATS IN ME
 
 Player figure (a/gofast.json, m/a_gofast.json): made after the owner's own drawing; working pictures made from that drawing with open models on our own card (Apache 2.0). Bones and base shape: Microsoft Rocketbox (MIT).
 GoFast Mansion: eigen ontwerp van GOFAST (eiland, huis, tuin, jungle, gebedshuis, vliegtuig en racebaan), alle modellen zelf gemaakt.
+Cuyperspassage (Amsterdam Centraal): het tegeltableau is gemaakt naar het echte tableau van Cornelis Boumeester, 's Lands schip Rotterdam en de haringvloot, ca. 1700-1725, Rijksmuseum BK-NM-10831-A, publiek domein (CC0).
